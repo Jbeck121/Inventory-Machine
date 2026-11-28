@@ -49,6 +49,23 @@ suite has 97 passing tests. It skips 1 MariaDB test unless you set
   processing pipeline, and the presentation plan.
 - `schema/` holds the SQL schema files.
 
+Three directories support the demo and the presentation:
+
+- `web_ui_test_scripts/` holds three scripts that fill the web UI with
+  data, so the demo does not need live Ollama. Run `setup_test_db.py`
+  first. It loads `schema/schema.sql` into the database that
+  `config.ini` names. Run `seed_test_data.py` next. It inserts fake
+  locations, tags, items, and item-tag links. Run `view_data.py` to
+  print those rows. It opens `web_ui_test_scripts/test_inventory.db`
+  by a fixed path, not the path in `config.ini`, so copy the seeded
+  database there or edit that line.
+- `diagrams/ER_diagrams/` holds the Entity-Relationship Diagram. The
+  `.drawio` file is the editable source. The `.svg` file is the export
+  for the slides.
+- `vision_model_client/` holds the first Ollama trial script. It is
+  not part of the pipeline. `inventory_machine/vision/client.py`
+  replaces it.
+
 See `SETUP.md` for install and test instructions.
 
 ## Scope: MVP vs. ideal final
