@@ -7,7 +7,7 @@ clusters. The pipeline stores every item, tag, image, and cluster in a
 normalized SQL database, and it prints a QR-code label for each storage
 location.
 
-This repository supports a COCS 640 (Database Systems I) course project,
+This repository supports a COSC 640 (Database Systems I) course project,
 Milestone 1, taught by Dr. Muhammad. Team members: Jesse Beck, Richard
 Baldwin, Kian Dong, and Reece Clem.
 
